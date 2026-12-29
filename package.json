@@ -1,5 +1,6 @@
 {
   "dependencies": {
     "pinia": "^3.0.3"
-  }
+  },
+  "packageManager": "pnpm@12.16.1"
 }

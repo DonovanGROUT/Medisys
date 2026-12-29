@@ -9,11 +9,12 @@
         "drop:test": "php bin/console doctrine:database:drop --env=test --force --if-exists",
         "migrate:test": "php bin/console doctrine:migrations:migrate --env=test --no-interaction",
         "fixtures:test": "php bin/console doctrine:fixtures:load --env=test --no-interaction",
-        "reset": "npm run drop && npm run create && npm run migrate && npm run fixtures",
-        "reset:test": "npm run drop:test && npm run create:test && npm run migrate:test && npm run fixtures:test",
-        "reset:full": "npm run reset && npm run reset:test",
+        "reset": "pnpm run drop && pnpm run create && pnpm run migrate && pnpm run fixtures",
+        "reset:test": "pnpm run drop:test && pnpm run create:test && pnpm run migrate:test && pnpm run fixtures:test",
+        "reset:full": "pnpm run reset && pnpm run reset:test",
         "test": "php bin/phpunit --testdox",
-        "test:full": "npm run reset:test && npm test",
+        "test:full": "pnpm run reset:test && pnpm test",
         "serve": "php -S 127.0.0.1:8000 -t public"
-    }
+    },
+    "packageManager": "pnpm@12.16.1"
 }
