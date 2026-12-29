@@ -16,5 +16,5 @@
         "test:full": "pnpm run reset:test && pnpm test",
         "serve": "php -S 127.0.0.1:8000 -t public"
     },
-    "packageManager": "pnpm@12.16.1"
+    "packageManager": "pnpm@11.8.0"
 }
